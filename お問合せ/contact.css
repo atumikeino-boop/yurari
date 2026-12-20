@@ -1,0 +1,198 @@
+#sub-kv {
+    position: relative;
+    width: 100%;
+    height: 300px; 
+    margin-top: 100px;
+    background: url(../images/tennzyou.jpeg) no-repeat center center / cover;
+    overflow: hidden;
+}
+
+
+.kv-sp-text {
+    writing-mode: vertical-rl;
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#sub-kv .kv-sp-text {
+    position: relative;
+    z-index: 2;
+}
+
+.kv-sp-text p {
+    font-size: 3rem;
+    margin-right: 30px;
+}
+
+
+
+
+
+ #sub-kv::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35); 
+  pointer-events: none;
+}
+
+
+ツタは暗くしない
+#sub-kv .ivy-light,
+#sub-kv .ivy-light2,
+#sub-kv .kv-ivy {
+    position: relative;
+    z-index: 2;
+}
+ 
+
+
+
+/* ---------------------------お問合せフォーム */
+
+
+input,
+button,
+textarea,
+select {
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: none;
+    border-radius: 0;
+    /* outline: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none; */
+}
+
+input#your-name,
+input#phone-num,
+input#e-mail {
+    font-size: 1.8rem;
+    height: 40px;
+    width: 400px;
+    border: 1px solid #c2c2c2;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.form-blk table {
+    border-spacing: 20px 30px;
+    margin: 0 auto;   
+}
+
+
+.form-blk .room,
+.form-blk .play {
+    margin: 0 10px;
+}
+
+
+select {
+    font-size: 1.8rem;
+    height: 40px;
+    width: 100px;
+    border: 1px solid #c2c2c2;
+    border-radius: 0;
+    background: #fff;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+textarea {
+    font-size: 1.8rem;
+    width: 400px;
+    height: 200px;
+    border: 1px solid #c2c2c2;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+input#btn-submit {
+    font-size: 1.6rem;
+    width: 200px;
+    height: 40px;
+    text-align: center;
+    line-height: 30px;
+    color: #fff;
+    background: #ea7558;
+    border-radius: 5px;
+}
+
+/* 画面が緩やかに */
+/* @view-transition {
+    navigation: auto;
+}
+
+@keyframes fade-out {
+    from { opacity: 1;}
+    to { opacity: 0;}
+}
+
+@keyframes fade-in {
+    from { opacity: 0;}
+    to { opacity: 1;}
+}
+
+::view-transition-old(root) {
+    animation: fade-out 0.8s ease;
+}
+
+::view-transition-new(root) {
+    animation: fade-in 0.8s ease;
+} */
+
+
+
+/* -------------------------レスポンシブ */
+
+@media screen and (max-width: 767px) {
+    /* .form-blk tr,
+    .form-blk th,
+    .form-blk td {
+        display: block;
+        
+
+    } */
+
+    header .inner {
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+        justify-content: flex-start;
+    }
+
+    header ul {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .form-blk .inner {
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .form-blk tr {
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .form-blk th,
+    .form-blk td {
+        display: block;
+        width: 100%;
+    }
+
+    .form-blk table {
+    border-spacing: 0 20px;
+    }
+
+    
+
+}

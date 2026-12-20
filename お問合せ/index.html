@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <title>お問合せ・予約</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <!-- ← これがまだ入っていませんでした（パスは tenpo.css の置き場所に合わせて調整） -->
+    <link rel="stylesheet" href="contact.css"> 
+</head>
+
+<body id="contact">
+    <header>
+        <div class="inner">
+            <h1 class="logo">
+                <a href="../index.html">
+                 <img src="../images/logo.svg" alt="ゆらり">
+                </a>
+            </h1>
+            <nav>
+                <ul>
+                    <li><a href="../お品書き/index.html">お品書き</a></li>
+                    <li><a href="../店舗情報/index.html">店舗情報</a></li>
+                    <li><a href="index.html">お問合せ・予約</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div id="sub-kv">
+            <div class="kv-sp-text">
+                <p>お問合せ<br>ご予約</p>
+            </div>
+        </div>
+
+        <div class="form-blk">
+            <div class="inner">
+                <form method="post" action="">
+                    <table>
+                        <tr>
+                            <th><label for="your-name" class="your-name-c">お名前</label></th>
+                            <td><input type="text" name="お名前" id="your-name"></td>
+                        </tr>
+                            
+                        <tr>
+                            <th><label for="phone-num" class="phone-num-c">電話番号</label></th>
+                            <td><input type="tel" name="電話番号" id="phone-num"></td>
+                        </tr>
+                            
+                        <tr>
+                            <th><label for="e-mail">メールアドレス</label></th>
+                            <td><input type="email" name="メールアドレス" id="e-mail"></td>
+                        </tr>
+                         
+                        <tr>
+                            <th></th>
+                            <td class="radio-blk">
+                                <input type="radio" name="radio" value="radio1" class="room">個室
+                                <input type="radio" name="radio" value="radio2" class="play">演奏会
+                            </td>
+                        </tr>
+                            
+                            
+                        <tr>
+                            <th><label for="month" class="reservation-c">ご予約希望日時</label></th>
+                            <td>
+                                <select name="month" id="month">
+                                    <option value="">-</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                    <option value="11">11</option>
+                                    <option value="12">12</option>
+                                </select>月
+                        
+                        
+                                <select name="day" id="day">
+                                    <option value="">-</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                    <option value="11">11</option>
+                                    <option value="12">12</option>
+                                    <option value="13">13</option>
+                                    <option value="14">14</option>
+                                    <option value="15">15</option>
+                                    <option value="16">16</option>
+                                    <option value="17">17</option>
+                                    <option value="18">18</option>
+                                    <option value="19">19</option>
+                                    <option value="20">20</option>
+                                    <option value="21">21</option>
+                                    <option value="22">22</option>
+                                    <option value="23">23</option>
+                                    <option value="24">24</option>
+                                    <option value="25">25</option>
+                                    <option value="26">26</option>
+                                    <option value="27">27</option>
+                                    <option value="28">28</option>
+                                    <option value="29">29</option>
+                                    <option value="30">30</option>
+                                    <option value="31">31</option>
+                                </select>日
+                        
+                                <select name="time" id="time">
+                                    <option value="">-</option>
+                                    <option value="10">10</option>
+                                    <option value="11">11</option>
+                                    <option value="12">12</option>
+                                    <option value="13">13</option>
+                                    <option value="14">14</option>
+                                    <option value="15">15</option>
+                                    <option value="16">16</option>
+                                    <option value="17">17</option>
+                                    <option value="18">18</option>
+                                    <option value="19">19</option>
+                                    <option value="20">20</option>
+                                    <option value="21">21</option>
+                                    <option value="22">22</option>
+                                </select>時
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th><label for="message">お問合せ内容</label></th>
+                            <td><textarea name="お問合せ内容" id="message"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th></th>
+                            <td>
+                                <p class="notes"><span>※</span>は必須項目です。</p>
+                                <input type="submit" value="送信する" id="btn-submit">
+                            </td>
+                        </tr>
+                            
+                        
+                    </table>
+                </form>
+            </div>
+        </div>
+
+
+    </main>
+    <footer>
+        <h1>
+            <a href="../index.html">
+                <img src="../images/logo.svg" alt="ロゴ" style="width: 100px; height: 100px;">
+            </a>
+        </h1>
+        <div class="footer-inner">
+            <div class="footer-text">
+                <div class="text-left">
+                    <p >昔ながらの癒しの空間<br>居心地の良い場所に。</p>
+                </div>
+                <div class="text-right">
+                    <ul>
+                        <li class="li-bottom">045-223-442<br>神奈川県生田市西生田3-10-14</li>
+                    </ul>
+                </div>
+                
+            </div>
+        </div>
+        <div class="copyright">
+            <p>ゆらり©︎ 2026.All rights reserved.</p>
+        </div>
+        
+    </footer>
+    
+</body>
+</html>
