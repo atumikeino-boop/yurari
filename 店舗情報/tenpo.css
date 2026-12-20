@@ -1,0 +1,138 @@
+/* -----------------------下層 header */
+
+#sub-kv {
+    width: 100%;
+    height: 300px; /* 240〜300px前後でお好みに調整 */
+    margin-top: 100px;
+    background: url(../images/tenpo.jpeg) no-repeat center center / cover;
+    overflow: hidden;
+}
+
+
+/* 画面を少し暗くする膜 */
+#sub-kv::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35); /* 0.2〜0.5くらいで暗さを微調整 */
+  pointer-events: none;
+}
+
+
+
+/* 白地の文字 */
+#sub-kv .kv-text {
+    position: relative;
+    z-index: 2;
+}
+
+#sub-kv .kv-text p {
+    color: #fff;
+}
+
+
+/* -----------------------下層 情報 */
+
+
+/* 上段：写真エリア */
+
+
+#tenpo img {
+   margin-top: 100px;
+}
+
+
+.tenpo-photos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  /* margin-bottom: 24px; フッターの余計な幅  */
+  justify-items: center;
+}
+
+
+.tenpo-photos__item {
+  margin: 0;
+}
+
+.tenpo-photos__img {
+  margin: -100px 0 0;
+}
+
+
+.tenpo-photos__item img {
+  /* display: block;
+  justify-content: center; */
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto 12px;
+}
+
+.tenpo-photos__caption {
+  margin-bottom: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.tenpo-photos__body {
+  line-height: 1.8;
+}
+
+.tenpo-photos__member {
+  font-size: 0.8em;
+}
+
+.tenpo-photos__p {
+  text-align: left;
+}
+
+.tenpo-photos__body--boxed {
+  margin-top: 12px;
+  padding: 16px;
+  border: 1px solid #ccc;
+ 
+}
+
+
+/* 画面が緩やかに */
+/* @view-transition {
+    navigation: auto;
+}
+
+@keyframes fade-out {
+    from { opacity: 1;}
+    to { opacity: 0;}
+}
+
+@keyframes fade-in {
+    from { opacity: 0;}
+    to { opacity: 1;}
+}
+
+::view-transition-old(root) {
+    animation: fade-out 0.8s ease;
+}
+
+::view-transition-new(root) {
+    animation: fade-in 0.8s ease;
+} */
+
+
+
+
+
+
+/* ------------------------スマホ幅（768px以下）では写真を1列に */
+@media (max-width: 768px) {
+  .tenpo-photos {
+    grid-template-columns: 1fr;
+  }
+
+  header .inner {
+    width: 100%;
+    padding: 0 15px;
+    box-sizing: border-box;
+    justify-content: flex-start;
+  }
+}
